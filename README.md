@@ -79,6 +79,7 @@ Style: dark HUD, cyan `#00E5FF` accent, class colours red / orange / yellow / cy
 2. **Detection.** [`ships10.py`](ships10.py) on the 10 m anchorages, [`ships20.py`](ships20.py) as a wide-area check at 20 m.
 3. **Classification.** [`classify.py`](classify.py): pixels → lon/lat, zone, class and capacity → `ships_all.json`.
 4. **Render.** [`render.py`](render.py): every image is placed in one shared map frame and blended with feathered edges, so the camera can fly from 230 km wide down to a single tanker. The HUD is drawn with cairo, encoding is done with ffmpeg in two parallel processes.
+5. **Clean.** [`clean_metadata.sh`](clean_metadata.sh) strips container tags and encoder strings.
 
 Final detection list: [`data/ships_all.json`](data/ships_all.json) (lon, lat, zone, length, beam, class, capacity).
 
